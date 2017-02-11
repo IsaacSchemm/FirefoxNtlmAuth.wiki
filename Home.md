@@ -14,6 +14,10 @@ If you are on a local network (home, work) with a lot of sites where you might h
   * **Add your domain to the list.** Don't include a protocol or a server name. Using the example above, you'd add `mydomain.local` to the list.
   * **Check the "Enable pass-through on all non-FQDN sites" box.** You'll see this at the bottom of the dialog.
 
+# Uninstall Notes
+
+Disabling or uninstalling the extension will not remove or reset the list of integrated-authentication-enabled sites. In fact, if you want to remove the "Integrated Authentication Sites" option from the Tools menu, you can simply disable the extension after adding all of the sites you need.
+
 # If You Already Manually Configured Settings...
 
 **For more advanced users**, if you have already configured settings in one of these keys...
